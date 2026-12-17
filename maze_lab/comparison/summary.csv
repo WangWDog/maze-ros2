@@ -1,0 +1,5 @@
+planner,controller,runs,passed,plan_request_ms_mean,plan_request_ms_sd,plan_m_mean,plan_m_sd,actual_m_mean,actual_m_sd,sim_s_mean,sim_s_sd,init_error_m_mean,init_error_m_sd,localization_rmse_m_mean,localization_rmse_m_sd,tracking_rmse_m_mean,tracking_rmse_m_sd,final_error_m_mean,final_error_m_sd,clearance_m_mean,clearance_m_sd
+navfn,RPP,3,3,47.9665,2.79758,8.61884,0.0,8.50849,0.03115,36.647,0.14686,0.0338,0.00485,0.05094,0.00668,0.06021,0.00261,0.09113,0.02099,0.52626,0.02108
+navfn,DWB,3,3,50.96778,3.28894,8.61884,0.0,8.57063,0.05853,35.875,0.44554,0.04117,0.02308,0.06156,0.00689,0.07611,0.00381,0.07958,0.01115,0.48393,0.02867
+astar,RPP,3,3,132.4537,15.32659,8.84612,0.0,8.51771,0.03219,36.554,0.24001,0.03965,0.01228,0.05039,0.00431,0.06248,0.00863,0.09913,0.03017,0.45805,0.02769
+astar,DWB,3,3,131.32898,12.37057,8.84612,0.0,8.57531,0.09555,36.864,0.38558,0.05512,0.01193,0.05454,0.00518,0.05599,0.01244,0.08312,0.00574,0.45766,0.02374

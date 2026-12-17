@@ -1,0 +1,5 @@
+#!/usr/bin/env ruby
+# ros_gz_sim invokes gz through Ruby.
+args = ARGV.dup
+args.insert(1, '-s') if args.first == 'sim'
+exec(RbConfig.ruby, ENV.fetch('WAREHOUSE_GZ_REAL'), *args)
